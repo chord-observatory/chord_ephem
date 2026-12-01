@@ -1,6 +1,5 @@
 """Coordinate and velocity routines for CHORD.
 
-
 Functions
 =========
 
@@ -52,7 +51,6 @@ def get_range_rate(
     frame: str = "barycentric",
 ) -> float | np.ndarray:
     r"""Calculate rate at which distance between observer and source changes.
-
 
     Parameters
     ----------
