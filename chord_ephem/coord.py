@@ -54,7 +54,6 @@ def get_range_rate(
 ) -> float | np.ndarray:
     r"""Calculate rate at which distance between observer and source changes.
 
-    Port of `ch_ephem.coord.get_range_rate`, with an optional LSR frame.
 
     Parameters
     ----------
@@ -64,7 +63,7 @@ def get_range_rate(
         Unix time(s) for which to calculate range rate.
     obs
         An Observer instance to use. If not supplied use `chord`. For many
-        calculations changing from this default will make little difference.
+        calculations, changing from this default will make little difference.
     frame
         "barycentric" (default, as `ch_ephem`): the motion of the observer with
         respect to the solar-system barycentre (Earth's orbit and rotation).
