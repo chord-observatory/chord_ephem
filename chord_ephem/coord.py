@@ -1,6 +1,5 @@
 """Coordinate and velocity routines for CHORD.
 
-The CHORD counterpart of `ch_ephem.coord`, with the routines CHORD needs so far.
 
 Functions
 =========
