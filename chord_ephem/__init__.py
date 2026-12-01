@@ -35,6 +35,16 @@ Radio sources
 :py:mod:`chord_ephem.sources` provides the standard radio source catalogue:
 
     >>> from chord_ephem.sources import source_dictionary, CasA
+
+Velocities
+==========
+
+:py:mod:`chord_ephem.coord` gives the rate at which the distance to a source
+changes, for Doppler corrections, with respect to the barycentre or to the
+local standard of rest:
+
+    >>> from chord_ephem.coord import get_range_rate
+    >>> get_range_rate(CasA, 1793961119.9, frame="lsr")
 """
 
 from importlib.metadata import PackageNotFoundError, version
